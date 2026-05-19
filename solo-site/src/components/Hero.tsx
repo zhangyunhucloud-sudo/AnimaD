@@ -17,7 +17,7 @@ function HeroCard({
         : "from-orange-100/50 to-transparent";
 
   return (
-    <div className="relative overflow-hidden rounded-2xl border border-orange-200/60 bg-white/70 p-4 shadow-[0_0_0_1px_rgba(0,0,0,0.02)]">
+    <div className="relative overflow-hidden rounded-2xl border border-orange-200/60 bg-white/70 p-5 shadow-[0_0_0_1px_rgba(0,0,0,0.02)]">
       <div className={`absolute inset-0 bg-gradient-to-b ${accent}`} />
       <div className="relative">
         <div className="text-sm font-semibold tracking-wide text-zinc-900">{title}</div>
@@ -30,8 +30,8 @@ function HeroCard({
 export default function Hero() {
   return (
     <section id="positioning" className="relative overflow-hidden scroll-mt-28">
-      <div className="mx-auto flex min-h-[100svh] max-w-7xl items-start px-6 pb-10 pt-28 sm:px-8 sm:pb-12 sm:pt-32">
-        <div className="grid w-full items-start gap-10 lg:grid-cols-2 lg:gap-12">
+      <div className="mx-auto flex min-h-[100svh] max-w-7xl items-start px-6 pb-12 pt-28 sm:px-8 sm:pt-32 lg:items-center lg:pb-20">
+        <div className="grid w-full items-start gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-orange-200/60 bg-white/70 px-4 py-2 text-sm font-semibold text-zinc-800">
               <Sparkles className="h-4 w-4 text-orange-600" />
@@ -40,11 +40,11 @@ export default function Hero() {
             <h1 className="mt-6 text-[clamp(2.1rem,4.2vw,3.9rem)] font-semibold tracking-tight text-zinc-900 leading-[1.06]">
               次要独白：把日常记录，沉淀成可被温柔理解的长期记忆。
             </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-700 sm:text-lg">
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-700 sm:text-lg lg:max-w-none">
               你可以随手写下、拍下、说下。它会帮你提炼情绪与重点，逐步形成专属于你的记忆画像与人生回忆录。
             </p>
 
-            <div className="mt-7 grid max-w-2xl grid-cols-1 gap-3 sm:grid-cols-3">
+            <div className="mt-7 grid max-w-2xl grid-cols-1 gap-3 sm:grid-cols-3 lg:max-w-none">
               <div className="rounded-2xl border border-orange-200/60 bg-white/70 px-5 py-4 text-sm text-zinc-800">
                 <div className="font-semibold text-zinc-900">多模态记录</div>
                 <div className="mt-1 text-zinc-600">文字 / 图片 / 视频 / 语音</div>
@@ -79,7 +79,7 @@ export default function Hero() {
 
           <div className="relative">
             <div className="pointer-events-none absolute -inset-6 rounded-[30px] bg-gradient-to-b from-orange-200/35 via-rose-200/10 to-transparent blur-2xl" />
-            <div className="relative overflow-hidden rounded-[28px] border border-orange-200/60 bg-white/70 p-6 sm:p-7">
+            <div className="relative overflow-hidden rounded-[28px] border border-orange-200/60 bg-white/70 p-7 sm:p-8">
               <div className="flex items-center justify-between">
                 <div className="text-sm font-semibold tracking-wide text-zinc-800">记忆正在沉淀</div>
                 <div className="h-3 w-36 overflow-hidden rounded-full bg-orange-100/80">
