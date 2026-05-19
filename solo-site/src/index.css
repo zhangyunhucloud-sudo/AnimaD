@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "LXGW WenKai", "Songti SC", "STSong", "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  background: #fff7ef;
+}
+
+body {
+  min-height: 100vh;
+  background: #fff7ef;
+}
+
+.solo-bg {
+  background:
+    radial-gradient(1200px 680px at 15% -10%, rgba(255, 141, 110, 0.24), transparent 58%),
+    radial-gradient(1000px 620px at 75% 0%, rgba(255, 200, 140, 0.28), transparent 60%),
+    radial-gradient(900px 760px at 60% 95%, rgba(255, 170, 140, 0.18), transparent 55%),
+    linear-gradient(180deg, rgba(255, 247, 239, 1) 0%, rgba(255, 250, 245, 1) 45%, rgba(255, 245, 236, 1) 100%);
+}
+
+.solo-noise {
+  position: relative;
+}
+
+.solo-noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+  opacity: 0.12;
+}
